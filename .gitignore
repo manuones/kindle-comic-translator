@@ -1,0 +1,21 @@
+# Build & Release artifacts
+build/
+dist/
+*.dmg
+*.zip
+*.iconset/
+
+# Secrets & local configs (NEVER commit API keys!)
+.env
+.env.*
+config.json
+app.lock
+*.key
+*.pem
+*.p12
+
+# Logs & OS junk
+*.log
+.DS_Store
+.swiftpm/
+xcuserdata/
